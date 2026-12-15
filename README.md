@@ -55,7 +55,7 @@ Berikut merupakan daftar proyek praktikum Mobile Programming yang saya kerjakan 
 | 7 | 04 | 04 | Navigasi Antar Halaman Menggunakan MaterialPageRoute dan Named Route | [Modul 07](https://github.com/mymnhUp/Modul-07-Navigasi-Antar-Halaman.git) |
 | 8 | 04 | 04 | Navigasi Antar Halaman dengan Mengirimkan Argumen Menggunakan Named Route | [Modul 08](https://github.com/mymnhUp/Modul-08-Navigasi-dengan-Argumen.git) |
 | 9 | 05 | 05 | StatefulWidget | [Modul 09](https://github.com/mymnhUp/Modul-09-StatefulWidget.git) |
-| 10 | 06 | 06 | Desain GUI, Navigasi, dan Integrasi API dengan JSON Serialization di Flutter | [Modul 10](REPO_URL_10) |
+| 10 | 06 | 06 | Desain GUI, Navigasi, dan Integrasi API dengan JSON Serialization di Flutter | [Modul 10](https://github.com/mymnhUp/Modul-10-Desain-GUI-Navigasi-dan-API.git) |
 | 11 | 07 | 07 | Manajemen State dengan GetX | [Modul 11](REPO_URL_11) |
 | 12 | 08 | 08 | Ujian Tengah Semester (UTS) | [Proyek UTS](https://github.com/mymnhUp/rasa_nusa.git) |
 

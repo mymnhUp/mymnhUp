@@ -1,5 +1,4 @@
-
-<!-- HEADER -->
+ <!-- HEADER -->
 <div align="center">
 
 # 👋 Hi, I'm Siti Maimunah!
@@ -58,6 +57,9 @@ Berikut merupakan daftar proyek praktikum Mobile Programming yang saya kerjakan 
 | 10 | 06 | 06 | Desain GUI, Navigasi, dan Integrasi API dengan JSON Serialization di Flutter | [Modul 10](https://github.com/mymnhUp/Modul-10-Desain-GUI-Navigasi-dan-API.git) |
 | 11 | 07 | 07 | Manajemen State dengan GetX | [Modul 11](https://github.com/mymnhUp/Modul-11-Manajemen-State-dengan-GetX.git) |
 | 12 | 08 | 08 | Ujian Tengah Semester (UTS) | [Proyek UTS](https://github.com/mymnhUp/rasa_nusa.git) |
+| 13 | 09 | 09 | Akses Lokasi dengan GPS di Flutter | Repository menyusul |
+| 14 | 10 | 10 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | Repository menyusul |
+| 15 | - | - | Ujian Akhir Semester (UAS) – RasaNusa | Repository menyusul |
 
 ---
 

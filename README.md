@@ -1,4 +1,5 @@
  <!-- HEADER -->
+
 <div align="center">
 
 # 👋 Hi, I'm Siti Maimunah!
@@ -6,10 +7,6 @@
 ### 🎓 Informatics Engineering Student
 
 **UIN Maulana Malik Ibrahim Malang**
-
-[![GitHub](https://img.shields.io/badge/GitHub-mymnhUp-181717?style=for-the-badge&logo=github)](https://github.com/mymnhUp)
-[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
-[![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev/)
 
 *"Learning, Building, and Growing Through Technology."*
 
@@ -57,9 +54,9 @@ Berikut merupakan daftar proyek praktikum Mobile Programming yang saya kerjakan 
 | 10 | 06 | 06 | Desain GUI, Navigasi, dan Integrasi API dengan JSON Serialization di Flutter | [Modul 10](https://github.com/mymnhUp/Modul-10-Desain-GUI-Navigasi-dan-API.git) |
 | 11 | 07 | 07 | Manajemen State dengan GetX | [Modul 11](https://github.com/mymnhUp/Modul-11-Manajemen-State-dengan-GetX.git) |
 | 12 | 08 | 08 | Ujian Tengah Semester (UTS) | [Proyek UTS](https://github.com/mymnhUp/rasa_nusa.git) |
-| 13 | 09 | 09 | Akses Lokasi dengan GPS di Flutter | Repository menyusul |
-| 14 | 10 | 10 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | Repository menyusul |
-| 15 | - | - | Ujian Akhir Semester (UAS) – RasaNusa | Repository menyusul |
+| 13 | 09 | 09 | Akses Lokasi dengan GPS di Flutter | [Modul 12](https://github.com/mymnhUp/Modul-12-Akses-Lokasi-dengan-GPS.git) |
+| 14 | 10 | 10 | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul 13](https://github.com/mymnhUp/Modul-13-Operasi-CRUD-REST-API.git) |
+| 15 | - | - | Ujian Akhir Semester (UAS) – RasaNusa | [Proyek UAS](https://github.com/mymnhUp/rasa_nusa_uas.git) |
 
 ---
 

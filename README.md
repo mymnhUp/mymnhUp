@@ -50,7 +50,7 @@ Berikut merupakan daftar proyek praktikum Mobile Programming yang saya kerjakan 
 | 2 | 01 | 01 | Widget Row dan Column | [Modul 02](https://github.com/mymnhUp/Modul-02-Widget-Row-dan-Column.git) |
 | 3 | 02 | 02 | Pengaturan Layout Row dan Column di Flutter | [Modul 03](https://github.com/mymnhUp/Modul-03-Pengaturan-Layout-Row-dan-Column.git) |
 | 4 | 02 | 02 | Widget Flexible dan Expanded | [Modul 04](https://github.com/mymnhUp/Modul-04-Flexible-dan-Expanded.git) |
-| 5 | 03 | 03 | Widget SizedBox, Spacer, dan Card | [Modul 05]([REPO_URL_05](https://github.com/mymnhUp/Modul-05-SizedBox-Spacer-dan-Card.git) |
+| 5 | 03 | 03 | Widget SizedBox, Spacer, dan Card | [Modul 05](https://github.com/mymnhUp/Modul-05-SizedBox-Spacer-dan-Card.git) |
 | 6 | 03 | 03 | Widget GridView, ListView, GridView.builder, dan ListView.builder | [Modul 06](REPO_URL_06) |
 | 7 | 04 | 04 | Navigasi Antar Halaman Menggunakan MaterialPageRoute dan Named Route | [Modul 07](REPO_URL_07) |
 | 8 | 04 | 04 | Navigasi Antar Halaman dengan Mengirimkan Argumen Menggunakan Named Route | [Modul 08](REPO_URL_08) |
